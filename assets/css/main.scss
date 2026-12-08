@@ -1,0 +1,128 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
+
+/* News */
+
+.news-list {
+  padding-left: 1.25em;
+  font-size: $type-size-6;
+
+  li {
+    margin-bottom: 0.4em;
+  }
+}
+
+/* Publications */
+
+.page__content .pub-note {
+  color: mix(#fff, $text-color, 30%);
+  font-size: $type-size-6;
+}
+
+.pub-year {
+  margin: 1.5em 0 0.75em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid $border-color;
+}
+
+.page__content .pub-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .pub {
+  display: flex;
+  align-items: center;
+  gap: 1.25em;
+  margin: 0 0 1.5em;
+}
+
+.pub__teaser {
+  display: flex;
+  justify-content: center;
+  flex: 0 0 200px;
+
+  img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 130px;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.pub__body {
+  flex: 1;
+  min-width: 0;
+  font-size: $type-size-6;
+  line-height: 1.45;
+}
+
+.pub__title {
+  font-size: 1.1em;
+  font-weight: bold;
+
+  a {
+    color: $text-color;
+    text-decoration: none;
+
+    &:hover {
+      color: $link-color;
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub__venue {
+  color: $link-color;
+  font-style: italic;
+}
+
+.pub__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.35em;
+}
+
+.page__content .pub__btn {
+  padding: 0.05em 0.6em;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  color: $text-color;
+  font-size: 0.85em;
+  text-decoration: none;
+
+  &:hover {
+    border-color: $link-color;
+    color: $link-color;
+  }
+}
+
+@media (max-width: 600px) {
+  .page__content .pub {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6em;
+  }
+
+  .pub__teaser {
+    flex-basis: auto;
+    justify-content: flex-start;
+    max-width: 320px;
+
+    img {
+      max-height: 180px;
+    }
+  }
+}

@@ -21,10 +21,12 @@ twitter_username: Ruize Xu
 github_username: Rick-Xu315
 minimal_mistakes_skin: default
 search: true
+atom_feed:
+  hide: true
 
 # Build settings
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
+remote_theme: mmistakes/minimal-mistakes@4.28.1
 # Outputting
 # permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
@@ -48,6 +50,7 @@ include:
 
 # Plugins (previously gems:)
 plugins:
+  - jekyll-remote-theme
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
@@ -64,9 +67,6 @@ author:
           
           Email: ruize.xu.gr [at] Dartmouth [dot] edu
   links:
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://rick-xu315.github.io/"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       url: "https://x.com/RuizeXu8"
