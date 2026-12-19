@@ -13,6 +13,7 @@ My research interests are:
 
 ## News
 
+- **[Dec 2026]** [OpenForgeRL](https://arxiv.org/abs/2607.21557) accepted to ICLR 2027.
 - **[Nov 2026]** Gave a talk, *Delving into Agentic World Models*, at [TEA Talks](https://amore-labs.github.io/website/teatalks/teatalks.html) hosted by the AMOR/e Lab at TU Eindhoven.
 - **[Sep 2026]** Two papers accepted to NeurIPS 2026: [RWML](https://arxiv.org/abs/2602.05842) and [Displacement Geometry](https://arxiv.org/abs/2609.24209).
 - **[Aug 2026]** Two papers accepted to EMNLP 2026: my first-author paper on [how world models and policies compose in LLM agents](https://arxiv.org/abs/2608.30067) (Findings) and [DMV-Bench](https://arxiv.org/abs/2606.27499) (Main).

@@ -1,6 +1,15 @@
 # Publications shown on the About page, grouped by `year` in the order listed here.
 # `image` is a teaser figure under /assets/images/pubs/; the first link is also used for the title.
 
+- title: "OpenForgeRL: Train Harness-native Agents in Any Environment"
+  authors: "Xiao Yu, Baolin Peng, Ruize Xu, Hao Zou, Qianhui Wu, Hao Cheng, Wenlin Yao, Nikhil Singh, Zhou Yu, Jianfeng Gao"
+  venue: "ICLR 2027"
+  year: 2027
+  image: /assets/images/pubs/openforgerl.jpg
+  links:
+    - name: Paper
+      url: https://arxiv.org/abs/2607.21557
+
 - title: "How do World Models and Policies Compose in LLM Agents? A Joint Spectral and Behavioral Account"
   authors: "Ruize Xu, Xiao Yu, Yujin Tang, Chenming Shang, Nikhil Singh"
   venue: "Findings of EMNLP 2026"
@@ -55,15 +64,6 @@
   links:
     - name: Paper
       url: https://arxiv.org/abs/2506.00320
-
-- title: "OpenForgeRL: Train Harness-native Agents in Any Environment"
-  authors: "Xiao Yu, Baolin Peng, Ruize Xu, Hao Zou, Qianhui Wu, Hao Cheng, Wenlin Yao, Nikhil Singh, Zhou Yu, Jianfeng Gao"
-  venue: "arXiv preprint, 2026"
-  year: 2026
-  image: /assets/images/pubs/openforgerl.jpg
-  links:
-    - name: Paper
-      url: https://arxiv.org/abs/2607.21557
 
 - title: "ConFit v3: Improving Resume-Job Matching with LLM-based Re-Ranking"
   authors: "Xiao Yu*, Ruize Xu*, Chengyuan Xue*, Junyu Chen, Matthew So, Shijun Ma, Bo Liu, Xiangye Liang, Zhou Yu"
